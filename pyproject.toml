@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trama"
+version = "0.1.0"
+description = "Entorno interactivo en Python (100 % librería estándar) para explorar, manipular y convertir ficheros CSV, JSON y XML."
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [
+    { name = "Daniel Jiménez Rivarés" },
+]
+dependencies = []
+
+[project.optional-dependencies]
+windows = ["pyreadline3"]
+
+[project.scripts]
+trama = "trama.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

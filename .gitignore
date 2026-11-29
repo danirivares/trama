@@ -1,0 +1,17 @@
+# Python y empaquetado
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.egg-info/
+
+# Entornos virtuales y variables locales
+.venv/
+venv/
+.env
+
+# Ficheros de datos (evitar subir datasets al repositorio)
+*.csv
+*.json
+*.xml
